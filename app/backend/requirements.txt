@@ -1,0 +1,2 @@
+# As dependências ficam no requirements.txt da raiz do repositório.
+-r ../../requirements.txt

@@ -1,0 +1,6 @@
+Modelo de ameaças - acme-portal v3 (fictício)
+Data: 05/09/2026. Método: STRIDE. Participantes: arquiteto, security champion, dev lead.
+Resultado: 9 ameaças identificadas, 7 mitigadas no projeto e 2 aceitas com aprovação do Gerente de AppSec.
+Ameaça T3 (Spoofing): roubo de token de sessão. Mitigação: tokens de curta duração e rotação, requisito SEC-REQ-14 criado no backlog.
+Ameaça T6 (Information disclosure): logs com dados pessoais. Mitigação: mascaramento no logger central, requisito SEC-REQ-19.
+Revisão do projeto de arquitetura feita por revisor independente (arquiteto de outra equipe) em 12/09/2026, resultado aprovado com 3 ressalvas.

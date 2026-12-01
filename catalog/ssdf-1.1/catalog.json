@@ -1,0 +1,688 @@
+{
+  "framework": "NIST SP 800-218",
+  "version": "1.1",
+  "source": "https://csrc.nist.gov/pubs/sp/800/218/final",
+  "text_from": "transcrição da publicação (conferir com o xlsx)",
+  "counts": {
+    "groups": 4,
+    "practices": 19,
+    "tasks": 42
+  },
+  "groups": [
+    {
+      "id": "PO",
+      "name": "Prepare the Organization",
+      "name_pt": "Preparar a organização",
+      "practices": [
+        {
+          "id": "PO.1",
+          "name": "Define Security Requirements for Software Development",
+          "name_pt": "Definir requisitos de segurança para o desenvolvimento",
+          "tasks": [
+            {
+              "id": "PO.1.1",
+              "text": "Identify and document all security requirements for the organization's software development infrastructures and processes, and maintain the requirements over time.",
+              "name_pt": "Requisitos de segurança da infraestrutura e dos processos de desenvolvimento",
+              "keywords": "requisitos segurança infraestrutura processo desenvolvimento política sdlc requirements policy",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "PO.1.2",
+              "text": "Identify and document all security requirements for organization-developed software to meet, and maintain the requirements over time.",
+              "name_pt": "Requisitos de segurança do software desenvolvido",
+              "keywords": "requisitos segurança software aplicação autenticação criptografia owasp asvs requirements",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "PO.1.3",
+              "text": "Communicate requirements to all third parties who will provide commercial software components to the organization for reuse by the organization's own software. [Formerly PW.3.1]",
+              "name_pt": "Comunicar requisitos a terceiros fornecedores",
+              "keywords": "fornecedor terceiros contrato requisitos componentes comerciais acordo supplier vendor",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PO.2",
+          "name": "Implement Roles and Responsibilities",
+          "name_pt": "Implementar papéis e responsabilidades",
+          "tasks": [
+            {
+              "id": "PO.2.1",
+              "text": "Create new roles and alter responsibilities for existing roles as needed to encompass all parts of the SDLC. Periodically review and maintain the defined roles and responsibilities, updating them as needed.",
+              "name_pt": "Papéis e responsabilidades no SDLC",
+              "keywords": "papéis responsabilidades raci security champion responsável sdlc roles",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "PO.2.2",
+              "text": "Provide role-based training for all personnel with responsibilities that contribute to secure development. Periodically review personnel proficiency and role-based training, and update the training as needed.",
+              "name_pt": "Treinamento por papel em desenvolvimento seguro",
+              "keywords": "treinamento capacitação desenvolvimento seguro curso trilha training",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "PO.2.3",
+              "text": "Obtain upper management or authorizing official commitment to secure development, and convey that commitment to all with development-related roles and responsibilities.",
+              "name_pt": "Comprometimento da alta direção",
+              "keywords": "alta direção diretoria comprometimento aprovação patrocínio management commitment",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PO.3",
+          "name": "Implement Supporting Toolchains",
+          "name_pt": "Implementar cadeias de ferramentas de apoio",
+          "tasks": [
+            {
+              "id": "PO.3.1",
+              "text": "Specify which tools or tool types must or should be included in each toolchain to mitigate identified risks, as well as how the toolchain components are to be integrated with each other.",
+              "name_pt": "Especificar as ferramentas da cadeia",
+              "keywords": "ferramentas toolchain pipeline sast sca dast scanner integração tools",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento"
+              ]
+            },
+            {
+              "id": "PO.3.2",
+              "text": "Follow recommended security practices to deploy, operate, and maintain tools and toolchains.",
+              "name_pt": "Operar a cadeia de ferramentas com segurança",
+              "keywords": "ferramentas atualização manutenção runner pipeline permissões segredos hardening",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "PO.3.3",
+              "text": "Configure tools to generate artifacts of their support of secure software development practices as defined by the organization.",
+              "name_pt": "Ferramentas geram artefatos de evidência",
+              "keywords": "artefatos relatório sarif sbom log evidência gerado pipeline artifacts",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "registro"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PO.4",
+          "name": "Define and Use Criteria for Software Security Checks",
+          "name_pt": "Definir e usar critérios para verificações de segurança",
+          "tasks": [
+            {
+              "id": "PO.4.1",
+              "text": "Define criteria for software security checks and track throughout the SDLC.",
+              "name_pt": "Critérios para verificações de segurança",
+              "keywords": "critérios gate bloqueio severidade limiar aprovação quality gate criteria",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "PO.4.2",
+              "text": "Implement processes, mechanisms, etc. to gather and safeguard the necessary information in support of the criteria.",
+              "name_pt": "Coletar e proteger a informação dos critérios",
+              "keywords": "coleta métricas painel informação armazenamento retenção dashboard",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento",
+                "registro"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PO.5",
+          "name": "Implement and Maintain Secure Environments for Software Development",
+          "name_pt": "Manter ambientes de desenvolvimento seguros",
+          "tasks": [
+            {
+              "id": "PO.5.1",
+              "text": "Separate and protect each environment involved in software development.",
+              "name_pt": "Separar e proteger os ambientes",
+              "keywords": "ambientes separação desenvolvimento homologação produção segregação acesso environments",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "PO.5.2",
+              "text": "Secure and harden development endpoints (i.e., endpoints for software designers, developers, testers, builders, etc.) to perform development-related tasks using a risk-based approach.",
+              "name_pt": "Proteger as estações de desenvolvimento",
+              "keywords": "estações endpoints hardening antivírus edr criptografia disco notebooks desenvolvedores",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento",
+                "registro"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PS",
+      "name": "Protect Software",
+      "name_pt": "Proteger o software",
+      "practices": [
+        {
+          "id": "PS.1",
+          "name": "Protect All Forms of Code from Unauthorized Access and Tampering",
+          "name_pt": "Proteger todo o código contra acesso e adulteração",
+          "tasks": [
+            {
+              "id": "PS.1.1",
+              "text": "Store all forms of code – including source code, executable code, and configuration-as-code – based on the principle of least privilege so that only authorized personnel, tools, services, etc. have access.",
+              "name_pt": "Proteger o código com menor privilégio",
+              "keywords": "repositório código acesso menor privilégio branch protegida proteção revisão obrigatória commits assinados",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento",
+                "registro"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PS.2",
+          "name": "Provide a Mechanism for Verifying Software Release Integrity",
+          "name_pt": "Permitir verificar a integridade das versões",
+          "tasks": [
+            {
+              "id": "PS.2.1",
+              "text": "Make software integrity verification information available to software acquirers.",
+              "name_pt": "Informação de integridade para quem adquire",
+              "keywords": "hash sha256 assinatura cosign checksum integridade release signature",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento",
+                "registro"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PS.3",
+          "name": "Archive and Protect Each Software Release",
+          "name_pt": "Arquivar e proteger cada versão",
+          "tasks": [
+            {
+              "id": "PS.3.1",
+              "text": "Securely archive the necessary files and supporting data (e.g., integrity verification information, provenance data) to be retained for each software release.",
+              "name_pt": "Arquivar cada versão com segurança",
+              "keywords": "arquivo versão release retenção backup artefato armazenamento archive",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "PS.3.2",
+              "text": "Collect, safeguard, maintain, and share provenance data for all components of each software release (e.g., in a software bill of materials [SBOM]).",
+              "name_pt": "Proveniência e SBOM de cada versão",
+              "keywords": "sbom cyclonedx spdx componentes proveniência dependências bill of materials",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PW",
+      "name": "Produce Well-Secured Software",
+      "name_pt": "Produzir software bem protegido",
+      "practices": [
+        {
+          "id": "PW.1",
+          "name": "Design Software to Meet Security Requirements and Mitigate Security Risks",
+          "name_pt": "Projetar o software para atender requisitos e mitigar riscos",
+          "tasks": [
+            {
+              "id": "PW.1.1",
+              "text": "Use forms of risk modeling – such as threat modeling, attack modeling, or attack surface mapping – to help assess the security risk for the software.",
+              "name_pt": "Modelagem de ameaças e riscos",
+              "keywords": "modelagem ameaças threat modeling stride superfície ataque risco",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "PW.1.2",
+              "text": "Track and maintain the software's security requirements, risks, and design decisions.",
+              "name_pt": "Rastrear requisitos, riscos e decisões de projeto",
+              "keywords": "rastreabilidade decisões arquitetura adr riscos requisitos registro",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "PW.1.3",
+              "text": "Where appropriate, build in support for using standardized security features and services (e.g., enabling software to integrate with existing log management, identity management, access control, and vulnerability management systems) instead of creating proprietary implementations of security features and services. [Formerly PW.4.3]",
+              "name_pt": "Usar serviços de segurança padronizados",
+              "keywords": "identidade sso oauth oidc logs centralizados siem controle acesso padronizado",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PW.2",
+          "name": "Review the Software Design to Verify Compliance with Security Requirements and Risk Information",
+          "name_pt": "Revisar o projeto contra requisitos e riscos",
+          "tasks": [
+            {
+              "id": "PW.2.1",
+              "text": "Have 1) a qualified person (or people) who were not involved with the design and/or 2) automated processes instantiated in the toolchain review the software design to confirm and enforce that it meets all of the security requirements and satisfactorily addresses the identified risk information.",
+              "name_pt": "Revisão independente do projeto",
+              "keywords": "revisão projeto arquitetura design review independente revisor",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PW.4",
+          "name": "Reuse Existing, Well-Secured Software When Feasible Instead of Duplicating Functionality",
+          "name_pt": "Reutilizar software bem protegido",
+          "tasks": [
+            {
+              "id": "PW.4.1",
+              "text": "Acquire and maintain well-secured software components (e.g., software libraries, modules, middleware, frameworks) from commercial, open-source, and other third-party developers for use by the organization's software.",
+              "name_pt": "Adquirir componentes de terceiros bem protegidos",
+              "keywords": "bibliotecas dependências open source componentes terceiros repositório aprovado",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento"
+              ]
+            },
+            {
+              "id": "PW.4.2",
+              "text": "Create and maintain well-secured software components in-house following SDLC processes to meet common internal software development needs that cannot be better met by third-party software components.",
+              "name_pt": "Componentes internos bem protegidos",
+              "keywords": "componentes internos bibliotecas internas compartilhados reutilização",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "PW.4.4",
+              "text": "Verify that acquired commercial, open-source, and all other third-party software components comply with the requirements, as defined by the organization, throughout their life cycles.",
+              "name_pt": "Verificar componentes de terceiros",
+              "keywords": "sca dependency-check vulnerabilidades dependências licença cve verificação componentes",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento",
+                "registro"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PW.5",
+          "name": "Create Source Code by Adhering to Secure Coding Practices",
+          "name_pt": "Escrever código seguindo práticas de codificação segura",
+          "tasks": [
+            {
+              "id": "PW.5.1",
+              "text": "Follow all secure coding practices that are appropriate to the development languages and environment to meet the organization's requirements.",
+              "name_pt": "Práticas de codificação segura",
+              "keywords": "codificação segura padrão secure coding owasp validação entrada guia",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento",
+                "registro"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PW.6",
+          "name": "Configure the Compilation, Interpreter, and Build Processes to Improve Executable Security",
+          "name_pt": "Configurar compilação e build para segurança",
+          "tasks": [
+            {
+              "id": "PW.6.1",
+              "text": "Use compiler, interpreter, and build tools that offer features to improve executable security.",
+              "name_pt": "Ferramentas de build com recursos de segurança",
+              "keywords": "compilador build flags versão suportada ferramentas compilação",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "PW.6.2",
+              "text": "Determine which compiler, interpreter, and build tool features should be used and how each should be configured, then implement and use the approved configurations.",
+              "name_pt": "Configurações aprovadas de build",
+              "keywords": "configuração build aprovada flags reprodutível hardening pipeline",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento",
+                "registro"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PW.7",
+          "name": "Review and/or Analyze Human-Readable Code to Identify Vulnerabilities and Verify Compliance with Security Requirements",
+          "name_pt": "Revisar e analisar o código-fonte",
+          "tasks": [
+            {
+              "id": "PW.7.1",
+              "text": "Determine whether code review (a person looks directly at the code to find issues) and/or code analysis (tools are used to find issues in code, either in a fully automated way or in conjunction with a person) should be used, as defined by the organization.",
+              "name_pt": "Definir revisão e análise de código",
+              "keywords": "revisão código code review análise estática sast pull request política",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento"
+              ]
+            },
+            {
+              "id": "PW.7.2",
+              "text": "Perform the code review and/or code analysis based on the organization's secure coding standards, and record and triage all discovered issues and recommended remediations in the development team's workflow or issue tracking system.",
+              "name_pt": "Executar revisão e triar achados",
+              "keywords": "pull request aprovação revisor achados triagem issue sarif resultado",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "registro"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PW.8",
+          "name": "Test Executable Code to Identify Vulnerabilities and Verify Compliance with Security Requirements",
+          "name_pt": "Testar o código executável",
+          "tasks": [
+            {
+              "id": "PW.8.1",
+              "text": "Determine whether executable code testing should be performed to find vulnerabilities not identified by previous reviews, analysis, or testing and, if so, which types of testing should be used.",
+              "name_pt": "Definir os testes do executável",
+              "keywords": "testes dast fuzzing pentest teste segurança plano testes",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento"
+              ]
+            },
+            {
+              "id": "PW.8.2",
+              "text": "Scope the testing, design the tests, perform the testing, and document the results, including recording and triaging all discovered issues and recommended remediations in the development team's workflow or issue tracking system.",
+              "name_pt": "Executar e documentar os testes",
+              "keywords": "relatório teste pentest dast resultado achados escopo",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "registro"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PW.9",
+          "name": "Configure Software to Have Secure Settings by Default",
+          "name_pt": "Configurações seguras por padrão",
+          "tasks": [
+            {
+              "id": "PW.9.1",
+              "text": "Define a secure baseline by determining how to configure each setting that has an effect on security or a security-related setting so that the default settings are secure and do not weaken the security functions provided by the platform, network infrastructure, or services.",
+              "name_pt": "Definir a linha de base segura",
+              "keywords": "configuração padrão segura baseline hardening cis default",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "PW.9.2",
+              "text": "Implement the default settings (or groups of default settings, if applicable), and document each setting for software administrators.",
+              "name_pt": "Aplicar e documentar as configurações padrão",
+              "keywords": "configuração padrão documentação administradores guia instalação",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RV",
+      "name": "Respond to Vulnerabilities",
+      "name_pt": "Responder a vulnerabilidades",
+      "practices": [
+        {
+          "id": "RV.1",
+          "name": "Identify and Confirm Vulnerabilities on an Ongoing Basis",
+          "name_pt": "Identificar e confirmar vulnerabilidades continuamente",
+          "tasks": [
+            {
+              "id": "RV.1.1",
+              "text": "Gather information from software acquirers, users, and public sources on potential vulnerabilities in the software and third-party components that the software uses, and investigate all credible reports.",
+              "name_pt": "Coletar informações sobre vulnerabilidades",
+              "keywords": "vulnerabilidades cve monitoramento relatos usuários fontes públicas alerta",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "RV.1.2",
+              "text": "Review, analyze, and/or test the software's code to identify or confirm the presence of previously undetected vulnerabilities.",
+              "name_pt": "Revisar o código em busca de vulnerabilidades",
+              "keywords": "varredura contínua scan periódico análise código vulnerabilidades",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "registro"
+              ]
+            },
+            {
+              "id": "RV.1.3",
+              "text": "Have a policy that addresses vulnerability disclosure and remediation, and implement the roles, responsibilities, and processes needed to support that policy.",
+              "name_pt": "Política de divulgação de vulnerabilidades",
+              "keywords": "política divulgação vulnerabilidades security.txt psirt responsável",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "documento"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RV.2",
+          "name": "Assess, Prioritize, and Remediate Vulnerabilities",
+          "name_pt": "Avaliar, priorizar e corrigir vulnerabilidades",
+          "tasks": [
+            {
+              "id": "RV.2.1",
+              "text": "Analyze each vulnerability to gather sufficient information about risk to plan its remediation or other risk response.",
+              "name_pt": "Analisar o risco de cada vulnerabilidade",
+              "keywords": "análise risco cvss severidade impacto explorabilidade vulnerabilidade",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "RV.2.2",
+              "text": "Plan and implement risk responses for vulnerabilities.",
+              "name_pt": "Planejar e aplicar a resposta",
+              "keywords": "correção prazo sla remediação patch resposta risco aceite",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "RV.3",
+          "name": "Analyze Vulnerabilities to Identify Their Root Causes",
+          "name_pt": "Analisar a causa raiz das vulnerabilidades",
+          "tasks": [
+            {
+              "id": "RV.3.1",
+              "text": "Analyze identified vulnerabilities to determine their root causes.",
+              "name_pt": "Analisar a causa raiz",
+              "keywords": "causa raiz root cause análise postmortem vulnerabilidade",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "RV.3.2",
+              "text": "Analyze the root causes over time to identify patterns, such as a particular secure coding practice not being followed consistently.",
+              "name_pt": "Identificar padrões nas causas raiz",
+              "keywords": "padrões tendências métricas causas recorrentes análise periódica",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            },
+            {
+              "id": "RV.3.3",
+              "text": "Review the software for similar vulnerabilities to eradicate a class of vulnerabilities, and proactively fix them rather than waiting for external reports.",
+              "name_pt": "Erradicar classes de vulnerabilidades",
+              "keywords": "classe vulnerabilidade similares regra sast varredura proativa",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "artefato",
+                "registro"
+              ]
+            },
+            {
+              "id": "RV.3.4",
+              "text": "Review the SDLC process, and update it if appropriate to prevent (or reduce the likelihood of) the root cause recurring in updated software or in new software that is created.",
+              "name_pt": "Atualizar o SDLC a partir das causas raiz",
+              "keywords": "melhoria processo sdlc atualização lições aprendidas revisão",
+              "examples": [],
+              "references": [],
+              "expected_evidence": [
+                "documento",
+                "registro"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

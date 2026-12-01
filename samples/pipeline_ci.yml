@@ -1,0 +1,42 @@
+name: ci-seguranca
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  security-events: write
+jobs:
+  sast:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Semgrep (SAST)
+        run: semgrep scan --config p/owasp-top-ten --sarif -o semgrep.sarif --error --severity ERROR
+      - uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: semgrep.sarif
+  sca:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Trivy (SCA)
+        run: trivy fs --severity HIGH,CRITICAL --exit-code 1 .
+      - name: Gitleaks (segredos)
+        run: gitleaks detect --redact
+  sbom-e-assinatura:
+    needs: [sast, sca]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gerar SBOM com Syft
+        run: syft . -o cyclonedx-json > sbom.cdx.json
+      - name: Assinar com Cosign
+        run: cosign sign-blob --yes sbom.cdx.json > sbom.sig && sha256sum dist/* > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-evidencias
+          path: |
+            sbom.cdx.json
+            sbom.sig
+            SHA256SUMS

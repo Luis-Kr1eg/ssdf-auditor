@@ -1,0 +1,8 @@
+Registro de revisão de código - acme-portal (exportado do GitHub, fictício)
+
+PR #482 "Corrige validação de entrada na busca" - aberto em 2026-11-18 por dev.ana
+Revisor: dev.bruno (security champion). Status: approved em 2026-11-19. Resultado: merged na main após 2 comentários resolvidos.
+Achado da revisão: saída da busca sem escape (XSS). Triagem: issue SEC-311 aberta com severidade alta, corrigida em 2026-11-20.
+
+PR #487 "Atualiza jsonwebtoken para 9.0.2" - aberto em 2026-11-21 por dependabot
+Revisor: dev.carla. Status: approved em 2026-11-21. Resultado: merged. Varredura Trivy sem achados altos.

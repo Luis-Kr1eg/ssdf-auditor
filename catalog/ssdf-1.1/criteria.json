@@ -1,0 +1,724 @@
+{
+  "status": "RASCUNHO - revisar com especialista",
+  "evidence_types": {
+    "documento": "Política, procedimento, padrão ou desenho",
+    "artefato": "Artefato técnico: SBOM, SARIF, YAML de pipeline, configuração",
+    "registro": "Registro de execução com data e resultado: log, ata, relatório"
+  },
+  "tasks": {
+    "PO.1.1": [
+      {
+        "id": "PO.1.1-C1",
+        "text": "Existe documento que lista os requisitos de segurança da infraestrutura e dos processos de desenvolvimento.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.1.1-C2",
+        "text": "Os requisitos citam fontes (leis, normas, contratos ou políticas internas).",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.1.1-C3",
+        "text": "Há registro de revisão periódica dos requisitos, com data.",
+        "evidence": "registro"
+      }
+    ],
+    "PO.1.2": [
+      {
+        "id": "PO.1.2-C1",
+        "text": "Existe documento com os requisitos de segurança que o software desenvolvido deve atender.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.1.2-C2",
+        "text": "Os requisitos são verificáveis (ex.: baseados em OWASP ASVS ou equivalente).",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.1.2-C3",
+        "text": "Há registro de atualização dos requisitos ao longo do tempo, com data.",
+        "evidence": "registro"
+      }
+    ],
+    "PO.1.3": [
+      {
+        "id": "PO.1.3-C1",
+        "text": "Contratos ou acordos com fornecedores incluem requisitos de segurança.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.1.3-C2",
+        "text": "Há processo para comunicar os requisitos aos fornecedores de componentes.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.1.3-C3",
+        "text": "Há registro de que os requisitos foram enviados ou aceitos por fornecedor.",
+        "evidence": "registro"
+      }
+    ],
+    "PO.2.1": [
+      {
+        "id": "PO.2.1-C1",
+        "text": "Existe definição formal de papéis e responsabilidades de segurança no SDLC (ex.: matriz RACI).",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.2.1-C2",
+        "text": "Os papéis cobrem todas as fases do SDLC, inclusive resposta a vulnerabilidades.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.2.1-C3",
+        "text": "Há registro de revisão periódica dos papéis, com data.",
+        "evidence": "registro"
+      }
+    ],
+    "PO.2.2": [
+      {
+        "id": "PO.2.2-C1",
+        "text": "Existe plano de treinamento em desenvolvimento seguro por papel.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.2.2-C2",
+        "text": "Há registro de participação nos treinamentos, com data.",
+        "evidence": "registro"
+      },
+      {
+        "id": "PO.2.2-C3",
+        "text": "A proficiência é avaliada e o treinamento é atualizado periodicamente.",
+        "evidence": "registro"
+      }
+    ],
+    "PO.2.3": [
+      {
+        "id": "PO.2.3-C1",
+        "text": "A política de desenvolvimento seguro é aprovada pela alta direção.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.2.3-C2",
+        "text": "O comprometimento foi comunicado às equipes de desenvolvimento.",
+        "evidence": "registro"
+      },
+      {
+        "id": "PO.2.3-C3",
+        "text": "Há recursos ou responsáveis designados pela direção para o programa.",
+        "evidence": "documento"
+      }
+    ],
+    "PO.3.1": [
+      {
+        "id": "PO.3.1-C1",
+        "text": "Existe documento que define as ferramentas obrigatórias da cadeia (SAST, SCA, segredos etc.).",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.3.1-C2",
+        "text": "O pipeline integra as ferramentas definidas.",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PO.3.1-C3",
+        "text": "A escolha das ferramentas é ligada aos riscos identificados.",
+        "evidence": "documento"
+      }
+    ],
+    "PO.3.2": [
+      {
+        "id": "PO.3.2-C1",
+        "text": "Há procedimento para instalar, atualizar e manter as ferramentas da cadeia.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.3.2-C2",
+        "text": "O pipeline usa permissões mínimas e segredos protegidos.",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PO.3.2-C3",
+        "text": "Há registro de atualização das ferramentas, com data.",
+        "evidence": "registro"
+      }
+    ],
+    "PO.3.3": [
+      {
+        "id": "PO.3.3-C1",
+        "text": "As ferramentas geram relatórios em formato padrão (ex.: SARIF, SBOM).",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PO.3.3-C2",
+        "text": "Os artefatos são guardados (ex.: upload de artefato no pipeline).",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PO.3.3-C3",
+        "text": "Existe artefato gerado recentemente, com data e resultado.",
+        "evidence": "registro"
+      }
+    ],
+    "PO.4.1": [
+      {
+        "id": "PO.4.1-C1",
+        "text": "Existem critérios definidos para as verificações (ex.: bloquear severidade alta).",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.4.1-C2",
+        "text": "Os critérios são aplicados automaticamente no pipeline (gate).",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PO.4.1-C3",
+        "text": "Há acompanhamento dos critérios ao longo do SDLC.",
+        "evidence": "registro"
+      }
+    ],
+    "PO.4.2": [
+      {
+        "id": "PO.4.2-C1",
+        "text": "Há mecanismo que coleta os resultados das verificações.",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PO.4.2-C2",
+        "text": "Os resultados são armazenados com proteção e retenção definidas.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.4.2-C3",
+        "text": "Há painel ou relatório que consolida os resultados.",
+        "evidence": "registro"
+      }
+    ],
+    "PO.5.1": [
+      {
+        "id": "PO.5.1-C1",
+        "text": "Ambientes de desenvolvimento, teste e produção são separados.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.5.1-C2",
+        "text": "O acesso a cada ambiente segue o menor privilégio, com MFA.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.5.1-C3",
+        "text": "Há registro de monitoramento ou revisão de acesso aos ambientes.",
+        "evidence": "registro"
+      }
+    ],
+    "PO.5.2": [
+      {
+        "id": "PO.5.2-C1",
+        "text": "Existe padrão de hardening das estações de desenvolvimento.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PO.5.2-C2",
+        "text": "As estações têm proteção (EDR, criptografia de disco, atualização).",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PO.5.2-C3",
+        "text": "Há registro de conformidade das estações, com data.",
+        "evidence": "registro"
+      }
+    ],
+    "PS.1.1": [
+      {
+        "id": "PS.1.1-C1",
+        "text": "O código fica em repositório com acesso restrito por menor privilégio.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PS.1.1-C2",
+        "text": "Há proteção de branch (revisão obrigatória, sem push direto).",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PS.1.1-C3",
+        "text": "Há registro de revisão dos acessos ao repositório, com data.",
+        "evidence": "registro"
+      }
+    ],
+    "PS.2.1": [
+      {
+        "id": "PS.2.1-C1",
+        "text": "As versões publicadas têm hash ou assinatura digital.",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PS.2.1-C2",
+        "text": "A informação de verificação é disponibilizada aos clientes.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PS.2.1-C3",
+        "text": "Há registro de assinatura de uma versão recente, com data.",
+        "evidence": "registro"
+      }
+    ],
+    "PS.3.1": [
+      {
+        "id": "PS.3.1-C1",
+        "text": "Existe procedimento de arquivamento de cada versão.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PS.3.1-C2",
+        "text": "O arquivo inclui dados de integridade e proveniência.",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PS.3.1-C3",
+        "text": "Há registro de versão arquivada, com data.",
+        "evidence": "registro"
+      }
+    ],
+    "PS.3.2": [
+      {
+        "id": "PS.3.2-C1",
+        "text": "Existe SBOM (CycloneDX ou SPDX) da versão.",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PS.3.2-C2",
+        "text": "O SBOM é gerado automaticamente no pipeline.",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PS.3.2-C3",
+        "text": "O SBOM é mantido e compartilhado quando solicitado.",
+        "evidence": "documento"
+      }
+    ],
+    "PW.1.1": [
+      {
+        "id": "PW.1.1-C1",
+        "text": "Existe método definido de modelagem de ameaças (ex.: STRIDE).",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.1.1-C2",
+        "text": "Há modelo de ameaças do sistema, com data.",
+        "evidence": "registro"
+      },
+      {
+        "id": "PW.1.1-C3",
+        "text": "Os riscos do modelo geram requisitos ou mitigações.",
+        "evidence": "documento"
+      }
+    ],
+    "PW.1.2": [
+      {
+        "id": "PW.1.2-C1",
+        "text": "Requisitos e riscos de segurança são rastreados (ex.: no backlog).",
+        "evidence": "registro"
+      },
+      {
+        "id": "PW.1.2-C2",
+        "text": "Decisões de projeto de segurança são registradas (ex.: ADR).",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.1.2-C3",
+        "text": "Os registros são mantidos atualizados.",
+        "evidence": "registro"
+      }
+    ],
+    "PW.1.3": [
+      {
+        "id": "PW.1.3-C1",
+        "text": "O software usa serviços padronizados de identidade (ex.: SSO, OIDC).",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.1.3-C2",
+        "text": "Os logs são integrados à gestão centralizada.",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PW.1.3-C3",
+        "text": "Há diretriz que proíbe implementação própria de criptografia ou autenticação.",
+        "evidence": "documento"
+      }
+    ],
+    "PW.2.1": [
+      {
+        "id": "PW.2.1-C1",
+        "text": "Existe processo de revisão de segurança do projeto.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.2.1-C2",
+        "text": "O revisor não participou do projeto, ou a revisão é automatizada.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.2.1-C3",
+        "text": "Há registro de revisão de projeto, com data e resultado.",
+        "evidence": "registro"
+      }
+    ],
+    "PW.4.1": [
+      {
+        "id": "PW.4.1-C1",
+        "text": "Existe critério para escolher componentes de terceiros.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.4.1-C2",
+        "text": "As dependências vêm de fontes confiáveis (registro aprovado ou espelho).",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PW.4.1-C3",
+        "text": "As dependências são mantidas atualizadas (ex.: Dependabot, Renovate).",
+        "evidence": "artefato"
+      }
+    ],
+    "PW.4.2": [
+      {
+        "id": "PW.4.2-C1",
+        "text": "Componentes internos seguem o mesmo SDLC seguro.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.4.2-C2",
+        "text": "Há catálogo ou repositório dos componentes internos.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.4.2-C3",
+        "text": "Há registro de manutenção dos componentes internos.",
+        "evidence": "registro"
+      }
+    ],
+    "PW.4.4": [
+      {
+        "id": "PW.4.4-C1",
+        "text": "O pipeline executa análise de composição (SCA) das dependências.",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PW.4.4-C2",
+        "text": "Há resultado de SCA recente, com data e achados.",
+        "evidence": "registro"
+      },
+      {
+        "id": "PW.4.4-C3",
+        "text": "Há critério para tratar componentes vulneráveis ou fora de suporte.",
+        "evidence": "documento"
+      }
+    ],
+    "PW.5.1": [
+      {
+        "id": "PW.5.1-C1",
+        "text": "Existe padrão de codificação segura por linguagem.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.5.1-C2",
+        "text": "O padrão é aplicado por ferramenta (linter ou SAST).",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PW.5.1-C3",
+        "text": "Os desenvolvedores conhecem o padrão (treinamento ou checklist).",
+        "evidence": "registro"
+      }
+    ],
+    "PW.6.1": [
+      {
+        "id": "PW.6.1-C1",
+        "text": "As versões de compilador e interpretador são suportadas.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.6.1-C2",
+        "text": "O build usa recursos de segurança das ferramentas.",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PW.6.1-C3",
+        "text": "Há registro de atualização das ferramentas de build.",
+        "evidence": "registro"
+      }
+    ],
+    "PW.6.2": [
+      {
+        "id": "PW.6.2-C1",
+        "text": "Existe documento das configurações de build aprovadas.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.6.2-C2",
+        "text": "O pipeline aplica as configurações aprovadas.",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PW.6.2-C3",
+        "text": "Desvios são registrados e aprovados.",
+        "evidence": "registro"
+      }
+    ],
+    "PW.7.1": [
+      {
+        "id": "PW.7.1-C1",
+        "text": "Existe política que define quando usar revisão manual e análise automática.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.7.1-C2",
+        "text": "A política considera o risco do código.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.7.1-C3",
+        "text": "O pipeline executa análise estática.",
+        "evidence": "artefato"
+      }
+    ],
+    "PW.7.2": [
+      {
+        "id": "PW.7.2-C1",
+        "text": "Há registro de revisão de código (pull request aprovado), com data.",
+        "evidence": "registro"
+      },
+      {
+        "id": "PW.7.2-C2",
+        "text": "Há resultado de análise estática (ex.: SARIF), com data e achados.",
+        "evidence": "registro"
+      },
+      {
+        "id": "PW.7.2-C3",
+        "text": "Os achados são registrados e triados no sistema de issues.",
+        "evidence": "registro"
+      }
+    ],
+    "PW.8.1": [
+      {
+        "id": "PW.8.1-C1",
+        "text": "Existe definição dos tipos de teste de segurança (DAST, fuzzing, pentest).",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.8.1-C2",
+        "text": "A definição considera o risco do software.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.8.1-C3",
+        "text": "Os testes definidos estão no pipeline ou no calendário.",
+        "evidence": "artefato"
+      }
+    ],
+    "PW.8.2": [
+      {
+        "id": "PW.8.2-C1",
+        "text": "Há relatório de teste de segurança com escopo definido.",
+        "evidence": "registro"
+      },
+      {
+        "id": "PW.8.2-C2",
+        "text": "O relatório tem data e resultados.",
+        "evidence": "registro"
+      },
+      {
+        "id": "PW.8.2-C3",
+        "text": "Os achados são registrados e triados.",
+        "evidence": "registro"
+      }
+    ],
+    "PW.9.1": [
+      {
+        "id": "PW.9.1-C1",
+        "text": "Existe linha de base de configuração segura.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.9.1-C2",
+        "text": "Os padrões não enfraquecem a segurança da plataforma.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.9.1-C3",
+        "text": "A linha de base é revisada periodicamente.",
+        "evidence": "registro"
+      }
+    ],
+    "PW.9.2": [
+      {
+        "id": "PW.9.2-C1",
+        "text": "O software vem com as configurações seguras aplicadas.",
+        "evidence": "artefato"
+      },
+      {
+        "id": "PW.9.2-C2",
+        "text": "Existe documentação das configurações para administradores.",
+        "evidence": "documento"
+      },
+      {
+        "id": "PW.9.2-C3",
+        "text": "Há verificação automática das configurações.",
+        "evidence": "artefato"
+      }
+    ],
+    "RV.1.1": [
+      {
+        "id": "RV.1.1-C1",
+        "text": "Há monitoramento de fontes públicas de vulnerabilidades (CVE, avisos).",
+        "evidence": "artefato"
+      },
+      {
+        "id": "RV.1.1-C2",
+        "text": "Há canal para clientes e usuários relatarem vulnerabilidades.",
+        "evidence": "documento"
+      },
+      {
+        "id": "RV.1.1-C3",
+        "text": "Há registro de investigação de relato, com data e resultado.",
+        "evidence": "registro"
+      }
+    ],
+    "RV.1.2": [
+      {
+        "id": "RV.1.2-C1",
+        "text": "Há varredura periódica do código em produção.",
+        "evidence": "artefato"
+      },
+      {
+        "id": "RV.1.2-C2",
+        "text": "Há registro de varredura recente, com data e resultado.",
+        "evidence": "registro"
+      },
+      {
+        "id": "RV.1.2-C3",
+        "text": "Vulnerabilidades novas são confirmadas antes da correção.",
+        "evidence": "registro"
+      }
+    ],
+    "RV.1.3": [
+      {
+        "id": "RV.1.3-C1",
+        "text": "Existe política de divulgação e correção de vulnerabilidades.",
+        "evidence": "documento"
+      },
+      {
+        "id": "RV.1.3-C2",
+        "text": "Há papéis definidos (ex.: PSIRT) para a política.",
+        "evidence": "documento"
+      },
+      {
+        "id": "RV.1.3-C3",
+        "text": "A política é pública (ex.: security.txt).",
+        "evidence": "artefato"
+      }
+    ],
+    "RV.2.1": [
+      {
+        "id": "RV.2.1-C1",
+        "text": "Cada vulnerabilidade recebe análise de risco (ex.: CVSS).",
+        "evidence": "registro"
+      },
+      {
+        "id": "RV.2.1-C2",
+        "text": "A análise considera impacto e explorabilidade.",
+        "evidence": "documento"
+      },
+      {
+        "id": "RV.2.1-C3",
+        "text": "Há registro da análise, com data.",
+        "evidence": "registro"
+      }
+    ],
+    "RV.2.2": [
+      {
+        "id": "RV.2.2-C1",
+        "text": "Existem prazos de correção por severidade (SLA).",
+        "evidence": "documento"
+      },
+      {
+        "id": "RV.2.2-C2",
+        "text": "Há registro de correção aplicada, com data.",
+        "evidence": "registro"
+      },
+      {
+        "id": "RV.2.2-C3",
+        "text": "Aceite de risco é formal e aprovado.",
+        "evidence": "registro"
+      }
+    ],
+    "RV.3.1": [
+      {
+        "id": "RV.3.1-C1",
+        "text": "Existe processo de análise de causa raiz.",
+        "evidence": "documento"
+      },
+      {
+        "id": "RV.3.1-C2",
+        "text": "Há registro de análise de causa raiz, com data.",
+        "evidence": "registro"
+      },
+      {
+        "id": "RV.3.1-C3",
+        "text": "A análise gera ação corretiva.",
+        "evidence": "registro"
+      }
+    ],
+    "RV.3.2": [
+      {
+        "id": "RV.3.2-C1",
+        "text": "As causas raiz são consolidadas ao longo do tempo.",
+        "evidence": "registro"
+      },
+      {
+        "id": "RV.3.2-C2",
+        "text": "Há análise periódica de padrões, com data.",
+        "evidence": "registro"
+      },
+      {
+        "id": "RV.3.2-C3",
+        "text": "Os padrões geram melhorias (ex.: treinamento).",
+        "evidence": "documento"
+      }
+    ],
+    "RV.3.3": [
+      {
+        "id": "RV.3.3-C1",
+        "text": "Após uma vulnerabilidade, há busca por casos similares.",
+        "evidence": "registro"
+      },
+      {
+        "id": "RV.3.3-C2",
+        "text": "Regras novas são criadas nas ferramentas (ex.: regra SAST).",
+        "evidence": "artefato"
+      },
+      {
+        "id": "RV.3.3-C3",
+        "text": "Há registro de correção proativa, com data.",
+        "evidence": "registro"
+      }
+    ],
+    "RV.3.4": [
+      {
+        "id": "RV.3.4-C1",
+        "text": "O SDLC é revisado após análises de causa raiz.",
+        "evidence": "registro"
+      },
+      {
+        "id": "RV.3.4-C2",
+        "text": "Há versão atualizada do processo, com data.",
+        "evidence": "documento"
+      },
+      {
+        "id": "RV.3.4-C3",
+        "text": "As mudanças são comunicadas às equipes.",
+        "evidence": "registro"
+      }
+    ]
+  }
+}

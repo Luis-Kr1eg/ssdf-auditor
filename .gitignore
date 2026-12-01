@@ -1,0 +1,17 @@
+# Segredos (chave da API) — nunca subir
+.env
+**/.env
+!**/.env.example
+
+# Ambiente e dependências
+venv/
+.venv/
+**/node_modules/
+**/dist/
+**/__pycache__/
+.pytest_cache/
+
+# Dados locais (banco e documentos enviados)
+app/backend/data/
+*.db
+*.sqlite

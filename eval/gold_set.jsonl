@@ -1,0 +1,19 @@
+{"task": "PO.1.1", "gold": ["requisitos de segurança da infraestrutura e dos processos de desenvolvimento estão listados"], "label": "parcial"}
+{"task": "PO.2.1", "gold": ["matriz RACI do Anexo B define os papéis de segurança"], "label": "parcial"}
+{"task": "PO.2.3", "gold": ["Diretoria Executiva aprova esta política"], "label": "atendida"}
+{"task": "PO.3.1", "gold": ["ferramentas obrigatórias da cadeia são"], "label": "atendida"}
+{"task": "PO.4.1", "gold": ["pipeline bloqueia a liberação quando houver achado de severidade alta"], "label": "parcial"}
+{"task": "PO.5.1", "gold": ["ambientes de desenvolvimento, homologação e produção são separados"], "label": "parcial"}
+{"task": "PO.5.2", "gold": [], "label": "ausente"}
+{"task": "PS.1.1", "gold": ["branch main é protegida"], "label": "parcial"}
+{"task": "PS.2.1", "gold": ["assinadas com Cosign", "Assinar com Cosign"], "label": "atendida"}
+{"task": "PS.3.2", "gold": ["SBOM (software bill of materials) CycloneDX"], "label": "atendida"}
+{"task": "PW.1.1", "gold": ["modelagem de ameaças com o método STRIDE", "Método: STRIDE"], "label": "atendida"}
+{"task": "PW.2.1", "gold": ["revisor independente"], "label": "atendida"}
+{"task": "PW.4.4", "gold": ["Trivy (SCA)", "SCA com Trivy"], "label": "parcial"}
+{"task": "PW.7.2", "gold": ["Status: approved em 2026-11-19", "Relatório de análise estática (SAST) no formato SARIF"], "label": "atendida"}
+{"task": "PW.8.1", "gold": ["Testes DAST com OWASP ZAP rodam semanalmente"], "label": "parcial"}
+{"task": "PW.9.1", "gold": [], "label": "ausente"}
+{"task": "RV.1.3", "gold": ["política de divulgação de vulnerabilidades está publicada em security.txt"], "label": "atendida"}
+{"task": "RV.2.2", "gold": ["Prazos de correção (SLA) por severidade"], "label": "parcial"}
+{"task": "RV.3.1", "gold": [], "label": "ausente"}

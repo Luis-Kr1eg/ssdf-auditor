@@ -1,0 +1,60 @@
+# Sobe api + web (+ db e ollama opcionais). Padrão: SQLite e IA mock, roda sem nada além do Docker.
+# Jeito fácil: ./start.sh (Linux/macOS) ou start.bat (Windows) na raiz do repositório.
+#   docker compose up -d --build                          -> http://localhost:8080
+#   docker compose --profile postgres --profile ollama up -d --build   (ajuste o .env)
+services:
+  api:
+    build: { context: .., dockerfile: app/backend/Dockerfile }
+    # o Compose lê app/.env sozinho para preencher as variáveis abaixo (o arquivo é opcional)
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-sqlite:////srv/data/ssdf.db}
+      UPLOAD_DIR: /srv/data/uploads
+      LLM_PROVIDER: ${LLM_PROVIDER:-mock}
+      LLM_MODEL: ${LLM_MODEL:-qwen2.5:7b}
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-http://host.docker.internal:1234/v1}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      LLM_TIMEOUT: ${LLM_TIMEOUT:-120}
+      LLM_RETRIES: ${LLM_RETRIES:-2}
+      LLM_FALLBACK_MODELS: ${LLM_FALLBACK_MODELS:-}
+      LLM_REASONING_EFFORT: ${LLM_REASONING_EFFORT:-}
+      LLM_BATCH_SIZE: ${LLM_BATCH_SIZE:-1}
+      LLM_CONCURRENCY: ${LLM_CONCURRENCY:-2}
+      TOP_K: ${TOP_K:-5}
+      CHUNK_CHARS: ${CHUNK_CHARS:-900}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-25}
+    volumes: [api_data:/srv/data]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    depends_on:
+      db: { condition: service_healthy, required: false }   # só quando o perfil postgres está ativo
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health', timeout=4)"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 10s
+    restart: unless-stopped
+  web:
+    build: ./frontend
+    ports: ["${WEB_PORT:-8080}:80"]
+    depends_on:
+      api: { condition: service_healthy }
+    restart: unless-stopped
+  db:
+    profiles: [postgres]
+    image: postgres:16-alpine   # fase 2: trocar por pgvector/pgvector:pg16 para a busca vetorial
+    environment: { POSTGRES_USER: ssdf, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:-ssdf}", POSTGRES_DB: ssdf }
+    volumes: [db_data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ssdf -d ssdf"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+  ollama:
+    profiles: [ollama]
+    image: ollama/ollama:latest
+    volumes: [ollama_data:/root/.ollama]
+    ports: ["127.0.0.1:11434:11434"]
+    restart: unless-stopped
+volumes: { api_data: {}, db_data: {}, ollama_data: {} }

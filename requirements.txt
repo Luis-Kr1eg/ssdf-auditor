@@ -1,0 +1,27 @@
+# ============================================================
+#  auditor-ssdf — dependências Python (backend FastAPI)
+#  Fonte única: usada pelo Dockerfile e pelo desenvolvimento local.
+#
+#  Sem Docker:  pip install -r requirements.txt   (Python 3.11+)
+# ============================================================
+
+# --- API ---------------------------------------------------
+fastapi>=0.115,<1            # framework web (traz pydantic e starlette)
+uvicorn[standard]>=0.32      # servidor ASGI
+python-multipart>=0.0.20     # upload de arquivos (multipart/form-data)
+
+# --- Banco de dados ----------------------------------------
+sqlalchemy>=2.0.36           # ORM (SQLite por padrão)
+psycopg[binary]>=3.2         # driver PostgreSQL (perfil --postgres)
+
+# --- IA (Ollama / servidores compatíveis com OpenAI) -------
+httpx>=0.28                  # cliente HTTP para os provedores de LLM
+
+# --- Ingestão de evidências --------------------------------
+pypdf>=5.1                   # PDF
+python-docx>=1.1             # DOCX
+openpyxl>=3.1                # XLSX
+PyYAML>=6.0                  # YAML de pipeline CI/CD
+
+# --- Testes -------------------------------------------------
+pytest>=8.3
